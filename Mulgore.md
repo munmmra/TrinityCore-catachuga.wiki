@@ -2,6 +2,8 @@ Level: 1 - 10\
 Territory: Horde\
 Zone id: 215
 ***
+# Areas
+***
 Area Name: Camp Narach\
 Area id: 221
 ***
