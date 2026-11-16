@@ -3,7 +3,6 @@ Territory: Horde\
 Zone id: 215
 ***
 # Areas
-***
 Area Name: Camp Narach\
 Area id: 221
 ***
