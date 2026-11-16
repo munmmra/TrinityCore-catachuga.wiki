@@ -106,7 +106,7 @@ Continents
 > 17. Winterspring
 > 18. Darkshore
 > 19. Ahn'Qiraj: The Fallen Kingdom
-> 20. Mulgore
+> 20. [Mulgore](https://github.com/munmmra/TrinityCore-catachuga/wiki/Mulgore)
 > 21. Nightmare Scar
 > 22. Steelspark Station
 > 23. Durotar
