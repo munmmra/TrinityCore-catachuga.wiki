@@ -4,12 +4,12 @@ The world is divided into the following
 
 Continents
 1. The Maelstrom
-> 2. Deepholm 
-> 3. Tol Barad
-> 4. The Lost Isles
-> 5. Tol Barad Peninsula
-> 6. The Maelstrom
-> 7. Kezan
+> 1. Deepholm 
+> 2. Tol Barad
+> 3. The Lost Isles
+> 4. Tol Barad Peninsula
+> 5. The Maelstrom
+> 6. Kezan
 
 2. Northrend
 > 1. Icecrown Howling Fjord
