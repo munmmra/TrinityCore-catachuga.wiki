@@ -8,9 +8,9 @@
 | ---: | ---: |
 | Camp Narach | 221 |
 
-## Creatures
+### Creatures
 
-### Brave Running Wolf
+#### Brave Running Wolf
 reference: https://www.wowhead.com/cata/npc=3213/brave-running-wolf
 | name| id | amount | quest starter| quest ender| quest |
 | ---: |---: |---: |---: |---: |---: |
