@@ -10,8 +10,6 @@
 
 ### Creatures
 
-### Creatures
-
 #### Brave Running Wolf
 reference: https://www.wowhead.com/cata/npc=3213/brave-running-wolf
 | name | id | amount | quest starter | quest ender | quest |
@@ -24,7 +22,7 @@ creature_template
 | 3213 | 0 | 0 | 0 | 0 | 0 | 3776 | 0 | 0 | 0 | Brave Running Wolf |  | \N | \N | 90 | 90 | -1 | 0 | 105 | 0 | 1 | 1.14286 | 1 | 1 | 0 | 2000 | 2000 | 1 | 1 | 1 | 0 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 1 | 1 | 15 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 32768 | 4718598 | 16777216 | 0 | 0 | 0 |  | 15595 |
 
 <details>
-<summary>Haz clic aquí para ver el SQL</summary>
+<summary>Click to view SQL</summary>
 
 ```sql
 -- creature (spawns)
@@ -57,7 +55,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 36943 | 0 | 0 | 0 | 2952 | 0 | 1967 | 0 | 0 | 0 | Bristleback Invader |  |  |  | 1 | 2 | 0 | 0 | 2102 | 0 | 1 | 0.857143 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 0 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 36943 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 100 | 1 | 0 | 0 | 0 | 524320 | 0 | 0 | 128 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 36943 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -81,6 +81,9 @@ INSERT INTO `world`.`smart_scripts` VALUES
 (36943,0,0,0,11,0,100,1,0,0,0,0,0,11,81653,0,0,0,0,0,1,0,0,0,0,0,0,0,'Bristleback Invader - On Respawn - Cast \'Bristleback\' (No Repeat)'),
 (36943,0,1,0,0,0,100,0,2000,4000,25000,28000,0,11,11977,0,0,0,0,0,2,0,0,0,0,0,0,0,'Bristleback Invader - In Combat - Cast \'Rend\'');
 ``` 
+
+</details>
+
 #### Bronk Steelrage
 reference: https://www.wowhead.com/cata/npc=3075/bronk-steelrage
 | name | id | amount | quest starter | quest ender | quest |
@@ -92,7 +95,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3075 | 0 | 0 | 0 | 0 | 0 | 3801 | 0 | 0 | 0 | Bronk Steelrage |  | Armorer & Shieldcrafter | \N | 10 | 10 | 0 | 0 | 104 | 4224 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3075 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -110,6 +115,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3075 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Chief Hawkwind
 reference: https://www.wowhead.com/cata/npc=2981/chief-hawkwind
 | name | id | amount | quest starter | quest ender | quest |
@@ -121,7 +129,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 2981 | 0 | 0 | 0 | 0 | 0 | 3809 | 0 | 0 | 0 | Chief Hawkwind |  | \N | \N | 36 | 36 | 0 | 0 | 104 | 3 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 0 | 1 | 1.15 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 2981 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -139,6 +149,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 2981 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 (2981,0,0,0,19,0,100,512,24861,0,0,0,0,80,298100,0,0,0,0,0,1,0,0,0,0,0,0,0,'Chief Hawkwind - On Quest 24861 Accept - Run Script');
 ``` 
+
+</details>
+
 #### Fledgling Brave
 reference: https://www.wowhead.com/cata/npc=36942/fledgling-brave
 | name | id | amount | quest starter | quest ender | quest |
@@ -150,7 +163,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 36942 | 0 | 0 | 0 | 0 | 0 | 30575 | 33412 | 30626 | 33413 | Fledgling Brave |  |  |  | 5 | 5 | 0 | 0 | 1935 | 0 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 0 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 584 | 0 | 0 | SmartAI | 0 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 4718598 | 16777216 | 0 | 128 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 36942 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -172,6 +187,9 @@ INSERT INTO `world`.`smart_scripts` VALUES
 (36942,0,1,0,9,0,100,512,0,5,7000,9000,0,11,81502,0,0,0,0,0,2,0,0,0,0,0,0,0,'Fledgling Brave - Within 0-5 Range - Cast \'Cleave\''),
 (36942,0,2,0,9,0,100,512,0,5,17000,22000,0,11,81500,0,0,0,0,0,1,0,0,0,0,0,0,0,'Fledgling Brave - Within 0-5 Range - Cast \'War Stomp\'');
 ``` 
+
+</details>
+
 #### Gart Mistrunner
 reference: https://www.wowhead.com/cata/npc=3060/gart-mistrunner
 | name | id | amount | quest starter | quest ender | quest |
@@ -183,7 +201,10 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3060 | 0 | 0 | 0 | 0 | 0 | 3819 | 0 | 0 | 0 | Gart Mistrunner |  | Druid Trainer | \N | 9 | 9 | 0 | 0 | 104 | 51 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 11 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3060 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -201,6 +222,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3060 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 (3060,0,0,0,1,0,100,0,100000,150000,100000,150000,0,5,18,0,0,0,0,0,1,0,0,0,0,0,0,0,'Every 100 - 150 seconds - Self: Play emote ONESHOT_CRY (18)');
 ``` 
+
+</details>
+
 #### Harutt Thunderhorn
 reference: https://www.wowhead.com/cata/npc=3059/harutt-thunderhorn
 | name | id | amount | quest starter | quest ender | quest |
@@ -212,7 +236,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3059 | 0 | 0 | 0 | 0 | 0 | 3793 | 0 | 0 | 0 | Harutt Thunderhorn |  | Warrior Trainer | \N | 10 | 10 | 0 | 0 | 104 | 51 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 1 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3059 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -230,6 +256,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3059 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 (3059,0,0,0,1,0,100,0,100000,150000,100000,150000,0,5,18,0,0,0,0,0,1,0,0,0,0,0,0,0,'Every 100 - 150 seconds - Self: Play emote ONESHOT_CRY (18)');
 ``` 
+
+</details>
+
 #### Kawnie Softbreeze
 reference: https://www.wowhead.com/cata/npc=3072/kawnie-softbreeze
 | name | id | amount | quest starter | quest ender | quest |
@@ -241,7 +270,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3072 | 0 | 0 | 0 | 0 | 0 | 3797 | 0 | 0 | 0 | Kawnie Softbreeze |  | General Goods | \N | 8 | 8 | 0 | 0 | 104 | 640 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3072 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -259,6 +290,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3072 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Lanka Farshot
 reference: https://www.wowhead.com/cata/npc=3061/lanka-farshot
 | name | id | amount | quest starter | quest ender | quest |
@@ -270,7 +304,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3061 | 0 | 0 | 0 | 0 | 0 | 3810 | 0 | 0 | 0 | Lanka Farshot |  | Hunter Trainer | \N | 11 | 11 | 0 | 0 | 104 | 51 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 3 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3061 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -288,6 +324,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3061 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Marjak Keenblade
 reference: https://www.wowhead.com/cata/npc=3073/marjak-keenblade
 | name | id | amount | quest starter | quest ender | quest |
@@ -299,7 +338,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3073 | 0 | 0 | 0 | 0 | 0 | 3799 | 0 | 0 | 0 | Marjak Keenblade |  | Weaponsmith | \N | 9 | 9 | 0 | 0 | 104 | 4224 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 134742118 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3073 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -317,6 +358,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3073 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Meela Dawnstrider
 reference: https://www.wowhead.com/cata/npc=3062/meela-dawnstrider
 | name | id | amount | quest starter | quest ender | quest |
@@ -328,7 +372,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3062 | 0 | 0 | 0 | 0 | 0 | 10180 | 0 | 0 | 0 | Meela Dawnstrider |  | Shaman Trainer | \N | 10 | 10 | 0 | 0 | 104 | 51 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3062 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -346,6 +392,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3062 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 (3062,0,0,0,1,0,100,0,100000,150000,100000,150000,0,5,18,0,0,0,0,0,1,0,0,0,0,0,0,0,'Every 100 - 150 seconds - Self: Play emote ONESHOT_CRY (18)');
 ``` 
+
+</details>
+
 #### Moodan Sungrain
 reference: https://www.wowhead.com/cata/npc=3883/moodan-sungrain
 | name | id | amount | quest starter | quest ender | quest |
@@ -357,7 +406,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3883 | 0 | 0 | 0 | 0 | 0 | 3812 | 0 | 0 | 0 | Moodan Sungrain |  | Baker | \N | 11 | 11 | 0 | 0 | 104 | 640 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3883 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -375,6 +426,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3883 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Mulgore Offering Credit Bunny
 reference: https://www.wowhead.com/cata/npc=38438/mulgore-offering-credit-bunny
 | name | id | amount | quest starter | quest ender | quest |
@@ -386,7 +440,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 38438 | 0 | 0 | 0 | 0 | 0 | 328 | 11686 | 0 | 0 | Mulgore Offering Credit Bunny |  |  |  | 1 | 1 | 0 | 0 | 190 | 0 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 33555200 | 2048 | 0 | 0 | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 128 | 614 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 38438 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -404,6 +460,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 38438 AND `source_type
 INSERT INTO `world`.`smart_scripts` VALUES
 (38438,0,0,0,8,0,100,0,71898,0,0,0,0,33,38438,0,0,0,0,0,7,0,0,0,0,0,0,0,'On spell Funeral Offering (71898) hit - Caster: Give kill credit Mulgore Offering Credit Bunny (38438)');
 ``` 
+
+</details>
+
 #### Plainstrider
 reference: https://www.wowhead.com/cata/npc=2955/plainstrider
 | name | id | amount | quest starter | quest ender | quest |
@@ -415,7 +474,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 2955 | 0 | 0 | 0 | 0 | 0 | 1219 | 0 | 0 | 0 | Plainstrider |  | \N | \N | 1 | 2 | 0 | 0 | 189 | 0 | 0.666668 | 0.857143 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 0 | 2048 | 12 | 0 | 0 | 0 | 1 | 1 | 0 | 2955 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 100 | 1 | 0 | 0 | 0 | 524304 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 2955 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -434,6 +495,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 2955 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 (2955,0,0,0,4,0,100,1,0,0,0,0,0,11,66060,0,0,0,0,0,1,0,0,0,0,0,0,0,'Plainstrider - On Aggro - Cast \'Sprint\' (No Repeat)');
 ``` 
+
+</details>
+
 #### Prairie Dog
 reference: https://www.wowhead.com/cata/npc=2620/prairie-dog
 | name | id | amount | quest starter | quest ender | quest |
@@ -445,7 +509,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 2620 | 0 | 0 | 0 | 0 | 0 | 1072 | 0 | 0 | 0 | Prairie Dog |  |  | \N | 1 | 1 | 0 | 0 | 31 | 0 | 1 | 0.857143 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 0 | 2048 | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 1 | 1 | 0.2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 100 | 1 | 0 | 0 | 2 | 6 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 2620 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -463,6 +529,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 2620 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Romo's Standard Bunny
 reference: https://www.wowhead.com/cata/npc=37522/romo's-standard-bunny
 | name | id | amount | quest starter | quest ender | quest |
@@ -474,7 +543,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 37522 | 0 | 0 | 0 | 0 | 0 | 328 | 11686 | 0 | 0 | Romo's Standard Bunny |  |  |  | 1 | 1 | 0 | 0 | 35 | 0 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 33554432 | 2048 | 0 | 0 | 0 | 0 | 10 | 1048576 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 128 | 774 | 0 | 40960 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 37522 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -492,6 +563,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 37522 AND `source_type
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Seer Ravenfeather
 reference: https://www.wowhead.com/cata/npc=37724/seer-ravenfeather
 | name | id | amount | quest starter | quest ender | quest |
@@ -503,7 +577,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 37724 | 0 | 0 | 0 | 0 | 0 | 30729 | 0 | 0 | 0 | Seer Ravenfeather |  | Priest Trainer |  | 10 | 10 | 0 | 0 | 104 | 51 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 5 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 37724 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -521,6 +597,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 37724 AND `source_type
 INSERT INTO `world`.`smart_scripts` VALUES
 (37724,0,0,0,1,0,100,0,100000,150000,100000,150000,0,5,18,0,0,0,0,0,1,0,0,0,0,0,0,0,'Every 100 - 150 seconds - Self: Play emote ONESHOT_CRY (18)');
 ``` 
+
+</details>
+
 #### Sunwalker Helaku
 reference: https://www.wowhead.com/cata/npc=37737/sunwalker-helaku
 | name | id | amount | quest starter | quest ender | quest |
@@ -532,7 +611,10 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 37737 | 0 | 0 | 0 | 0 | 0 | 30447 | 0 | 0 | 0 | Sunwalker Helaku |  | Paladin Trainer |  | 5 | 5 | 0 | 0 | 104 | 51 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 2 | 768 | 2048 | 0 | 0 | 2 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 37737 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -550,6 +632,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 37737 AND `source_type
 INSERT INTO `world`.`smart_scripts` VALUES
 (37737,0,0,0,1,0,100,0,100000,150000,100000,150000,0,5,18,0,0,0,0,0,1,0,0,0,0,0,0,0,'Every 100 - 150 seconds - Self: Play emote ONESHOT_CRY (18)');
 ``` 
+
+</details>
+
 #### Training Dummy
 reference: https://www.wowhead.com/cata/npc=44848/training-dummy
 | name | id | amount | quest starter | quest ender | quest |
@@ -561,7 +646,10 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 44848 | 0 | 0 | 0 | 0 | 0 | 3019 | 0 | 0 | 0 | Training Dummy |  |  |  | 3 | 3 | 0 | 0 | 7 | 0 | 1 | 1 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 0 | 32 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 32 | 0 | 270336 | 34606350 | 1073742336 | 8388613 | 0 | 0 | npc_training_dummy | 15595 |
 
-SQL insert
+
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 44848 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -586,6 +674,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 44848 AND `source_type
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Varia Hardhide
 reference: https://www.wowhead.com/cata/npc=3074/varia-hardhide
 | name | id | amount | quest starter | quest ender | quest |
@@ -597,7 +688,10 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3074 | 0 | 0 | 0 | 0 | 0 | 3798 | 0 | 0 | 0 | Varia Hardhide |  | Leather Armor Merchant | \N | 7 | 7 | 0 | 0 | 104 | 4224 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 768 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 138936422 | 0 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3074 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -615,6 +709,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3074 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 #### Wounded Brave
 reference: https://www.wowhead.com/cata/npc=45199/wounded-brave
 | name | id | amount | quest starter | quest ender | quest |
@@ -626,7 +723,10 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 45199 | 0 | 0 | 0 | 0 | 0 | 34145 | 34146 | 34147 | 34148 | Wounded Brave |  |  |  | 30 | 30 | 2 | 0 | 104 | 0 | 1 | 1.14286 | 1 | 0 | 0 | 2000 | 2000 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 4096 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 6 | 536870912 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+
+<details>
+<summary>Click to view SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 45199 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -649,6 +749,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 45199 AND `source_type
 INSERT INTO `world`.`smart_scripts` VALUES
 -- (sin smart_scripts);
 ``` 
+
+</details>
+
 ***
 Area Name: Fargaze Mesa\
 Area id: 4839
