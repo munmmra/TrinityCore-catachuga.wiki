@@ -8,6 +8,21 @@ Area id: 221
 ***
 Area Name: Fargaze Mesa\
 Area id: 4839
+
+## Creatures
+creatura: Brave Running Wolf\
+id: 3213\
+amount: 1\
+estatus: ya estaba\
+nota: 0\
+reference: https://www.wowhead.com/cata/npc=3213/brave-running-wolf
+---
+| guid | id | map | zoneId | areaId | spawnMask | phaseUseFlags | phaseMask | PhaseId | PhaseGroup | terrainSwapMap | modelid | equipment_id | position_x | position_y | position_z | orientation | spawntimesecs | wander_distance | currentwaypoint | curhealth | curmana | MovementType | npcflag | unit_flags | unit_flags2 | ScriptName | VerifiedBuild | 
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | 
+| 296026 | 3213 | 1 | 215 | 221 | 1 | 0 | 1 | 169 | 0 | -1 | 0 | 1 | -2955.97 | -288.141 | 59.5115 | 6.11419 | 300 | 10 | 0 | 1 | 0 | 1 | \N | \N | \N |  | 0 | 
+
+
+
 ***
 Area Name: Red Cloud Mesa\
 Area id: 220
