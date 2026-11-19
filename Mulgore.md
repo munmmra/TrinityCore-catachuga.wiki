@@ -23,7 +23,9 @@ creature_template
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: |
 | 3213 | 0 | 0 | 0 | 0 | 0 | 3776 | 0 | 0 | 0 | Brave Running Wolf |  | \N | \N | 90 | 90 | -1 | 0 | 105 | 0 | 1 | 1.14286 | 1 | 1 | 0 | 2000 | 2000 | 1 | 1 | 1 | 0 | 2048 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | SmartAI | 1 | 1 | 15 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 32768 | 4718598 | 16777216 | 0 | 0 | 0 |  | 15595 |
 
-SQL insert
+<details>
+<summary>Haz clic aquí para ver el SQL</summary>
+
 ```sql
 -- creature (spawns)
 DELETE FROM `world`.`creature` WHERE `id` = 3213 AND `map` = 1 AND `zoneId` = 215 AND `areaId` = 221;
@@ -41,6 +43,9 @@ DELETE FROM `world`.`smart_scripts` WHERE `entryorguid` = 3213 AND `source_type`
 INSERT INTO `world`.`smart_scripts` VALUES
 (3213,0,0,0,0,0,100,0,0,0,2300,3900,0,11,95826,64,0,0,0,0,2,0,0,0,0,0,0,0,'Brave Running Wolf - In Combat - Cast \'Shoot\'');
 ``` 
+
+</details>
+
 #### Bristleback Invader
 reference: https://www.wowhead.com/cata/npc=36943/bristleback-invader
 | name | id | amount | quest starter | quest ender | quest |
